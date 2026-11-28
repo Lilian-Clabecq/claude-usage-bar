@@ -27,28 +27,19 @@ claude plugin update barre-usage@claude-usage-bar
 ## Ce qu'il affiche
 
 - **5h** et **Week** : le pourcentage utilisé, et une jauge où le temps écoulé est hachuré jusqu'à un trait (là où tu serais à rythme régulier).
-- Une couleur qui passe du vert au rouge sombre selon ton avance sur le trait.
+- Une couleur qui passe du vert au rouge selon ton avance sur le trait.
 - À droite, l'heure de remise à zéro, puis « dans 5 j 19 h », ou « à sec Dim. 3h » si à ce rythme tu atteins la limite avant.
 - Au survol : ton rythme et l'heure du dernier relevé.
 
 ## Bon à savoir
 
-- Les textes sont en français si Windows est en français, en anglais sinon. La barre utilise la police Bahnschrift de Windows (une autre police la remplace ailleurs).
+- Les textes sont en français si Windows est en français, en anglais sinon. La barre utilise la police Bahnschrift de Windows.
 - La barre n'apparaît qu'après le premier message d'une conversation : l'appli ne la dessine pas avant.
 - Hors ligne, elle garde le dernier chiffre, grisé au-delà de 3 min.
 
 ## Ce qui sort de ton PC
 
-Le mod lit tes chiffres d'usage sur `https://api.anthropic.com/api/oauth/usage`, par la connexion de Claude Code (le mod ne voit jamais ton jeton). Cette adresse n'est **pas documentée** par Anthropic : elle peut changer ou disparaître. Sa limite de requêtes est stricte et partagée avec Claude Code, donc le mod la lit au plus une fois toutes les 50 s pour toutes les conversations, et s'arrête 5 min s'il est refusé. Ne baisse pas ce délai.
-
-## Vérifier
-
-Depuis le dossier parent du dépôt :
-
-```
-claude plugin validate claude-usage-bar
-claude plugin test claude-usage-bar
-```
+Le mod lit tes chiffres d'usage sur `https://api.anthropic.com/api/oauth/usage`, par la connexion de Claude Code (le mod ne voit jamais ton jeton). C'est l'adresse que j'ai trouvée, mais Anthropic pourrait la changer un jour ou la supprimer. Sa limite de requêtes est stricte et partagée avec Claude Code, donc le mod la lit au plus une fois toutes les 50 s pour toutes les conversations, et s'arrête 5 min s'il est refusé. Ne baisse pas ce délai.
 
 ## Licence
 
