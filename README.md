@@ -37,31 +37,31 @@ claude plugin update barre-usage@claude-usage-bar
 
 **Under the pace**: all good, in green.
 
-![Under the pace](docs/under-pace.png)
+![Under the pace](docs/under-pace-en.png)
 
 **Right on the pace**: in yellow.
 
-![Right on the pace](docs/on-pace.png)
+![Right on the pace](docs/on-pace-en.png)
 
 **Ahead of the pace**: orange then red, the excess is striped and the time you'll run out shows up.
 
-![Ahead of the pace](docs/over-pace.png)
+![Ahead of the pace](docs/over-pace-en.png)
 
 **Limit reached**: red until the reset.
 
-![Limit reached](docs/limit-reached.png)
+![Limit reached](docs/limit-reached-en.png)
 
 **Figures out of date** (offline): greyed out, with their age.
 
-![Figures out of date](docs/stale.png)
+![Figures out of date](docs/stale-en.png)
 
 **In light theme**:
 
-![Under the pace, light theme](docs/under-pace-light.png)
-![Right on the pace, light theme](docs/on-pace-light.png)
-![Ahead of the pace, light theme](docs/over-pace-light.png)
-![Limit reached, light theme](docs/limit-reached-light.png)
-![Figures out of date, light theme](docs/stale-light.png)
+![Under the pace, light theme](docs/under-pace-light-en.png)
+![Right on the pace, light theme](docs/on-pace-light-en.png)
+![Ahead of the pace, light theme](docs/over-pace-light-en.png)
+![Limit reached, light theme](docs/limit-reached-light-en.png)
+![Figures out of date, light theme](docs/stale-light-en.png)
 
 **In English then in French**, with the same figures:
 
