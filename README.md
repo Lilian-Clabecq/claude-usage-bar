@@ -6,6 +6,8 @@ A mod for the Code tab of the Claude app. Above the prompt, it shows your 5-hour
 
 > The code was written by Claude (Claude Code). The ideas, choices and testing are mine. I'm sharing it for anyone who's interested.
 
+![The bar above the prompt](docs/screenshot.png)
+
 ## Install
 
 In a terminal:
@@ -30,6 +32,41 @@ claude plugin update barre-usage@claude-usage-bar
 - A color that goes from green to red as you get ahead of that mark.
 - On the right, the reset time, then "in 5 d 19 h", or "empty Sun 3:00" if at this pace you'll hit the limit first.
 - On hover: your pace and when the figures were last read.
+
+## Screenshots
+
+**Under the pace**: all good, in green.
+
+![Under the pace](docs/under-pace.png)
+
+**Right on the pace**: in yellow.
+
+![Right on the pace](docs/on-pace.png)
+
+**Ahead of the pace**: orange then red, the excess is striped and the time you'll run out shows up.
+
+![Ahead of the pace](docs/over-pace.png)
+
+**Limit reached**: red until the reset.
+
+![Limit reached](docs/limit-reached.png)
+
+**Figures out of date** (offline): greyed out, with their age.
+
+![Figures out of date](docs/stale.png)
+
+**In light theme**:
+
+![Under the pace, light theme](docs/under-pace-light.png)
+![Right on the pace, light theme](docs/on-pace-light.png)
+![Ahead of the pace, light theme](docs/over-pace-light.png)
+![Limit reached, light theme](docs/limit-reached-light.png)
+![Figures out of date, light theme](docs/stale-light.png)
+
+**In English then in French**, with the same figures:
+
+![The bar in English](docs/language-en.png)
+![The bar in French](docs/language-fr.png)
 
 ## Good to know
 
