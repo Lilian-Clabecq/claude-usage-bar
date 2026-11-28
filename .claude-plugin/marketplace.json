@@ -1,0 +1,7 @@
+{
+  "name": "claude-usage-bar",
+  "owner": { "name": "Lilian Clabecq" },
+  "plugins": [
+    { "name": "barre-usage", "source": "./" }
+  ]
+}

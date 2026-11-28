@@ -1,0 +1,6 @@
+{
+  "name": "barre-usage",
+  "version": "0.8.1",
+  "description": "Barre au-dessus du prompt : limites 5 h et semaine lues dans chaque réponse et sur le serveur (une fois par 50 s pour toutes les conversations), rythme, remise à zéro",
+  "types": "./types/index.d.ts"
+}
