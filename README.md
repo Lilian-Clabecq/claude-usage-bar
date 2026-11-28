@@ -15,7 +15,7 @@ claude plugin marketplace add Lilian-Clabecq/claude-usage-bar
 claude plugin install barre-usage@claude-usage-bar
 ```
 
-Then open a **new conversation**: one that is already open keeps the old version.
+The bar shows up with your next message, even in a conversation that's already open.
 
 Update:
 

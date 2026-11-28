@@ -15,7 +15,7 @@ claude plugin marketplace add Lilian-Clabecq/claude-usage-bar
 claude plugin install barre-usage@claude-usage-bar
 ```
 
-Ouvre ensuite une **nouvelle conversation** : une conversation déjà ouverte garde l'ancienne version.
+La barre apparaît dès ton prochain message, même dans une conversation déjà ouverte.
 
 Mettre à jour :
 
