@@ -6,7 +6,7 @@ A mod for the Code tab of the Claude app. Above the prompt, it shows your 5-hour
 
 > The code was written by Claude (Claude Code). The ideas, choices and testing are mine. I'm sharing it for anyone who's interested.
 
-![The bar above the prompt](docs/screenshot.png)
+![The bar above the prompt](docs/screenshot-en.png)
 
 ## Install
 
