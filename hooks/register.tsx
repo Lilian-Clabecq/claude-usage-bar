@@ -73,8 +73,10 @@ const merge = (prev: Usage | null, list: readonly Reading[], at: number, now: nu
     const resetsAt = r.resetsAt === undefined ? undefined : toMinute(r.resetsAt)
     // Within one window usage only grows: a source that lags (the server behind a response, another conversation's
     // old figures) put the bar back from 16 % to 15 % right after a response.
+    // A drop of more than 5 points is not lag but a reset that kept the same reset time (a usage reset bought on
+    // claude.ai): the bar stayed at 68 % while the server said 4 %.
     const isSameWindow =
-      r === reading && had !== undefined && !had.isUnknown &&
+      r === reading && had !== undefined && !had.isUnknown && had.percentUsed - r.percentUsed <= 5 &&
       (resetsAt === undefined || had.resetsAt === undefined || Math.abs(Date.parse(resetsAt) - Date.parse(had.resetsAt)) < 30 * MINUTE)
     const percentUsed = isSameWindow ? Math.max(had.percentUsed, r.percentUsed) : r.percentUsed
     known.set(r.kind, {
